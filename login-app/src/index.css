@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* container basic spacing */
+div {
+  margin: 10px;
+}
+
+/* Buttons simple with no styling */
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+  background: white;
+  border: 1px solid black;
+}
+
+/* Just a basic horizontal line */
+hr {
+  margin: 20px 0;
+}
